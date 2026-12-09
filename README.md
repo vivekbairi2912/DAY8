@@ -34,3 +34,4 @@ Build a strong foundation in Python by practising data types, collection operati
 ## Author
 
 **Vivek Bairi** · [GitHub](https://github.com/vivekbairi2912)
+ · [LinkedIn](https://www.linkedin.com/in/bairi-vivek-342944374)
